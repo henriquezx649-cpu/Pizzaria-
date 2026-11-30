@@ -1,0 +1,6 @@
+{
+  "name": "Forno Vero — Pizzaria Artesanal",
+  "description": "Pizzaria artesanal com fermentação natural de 48 horas, forno a lenha e sistema completo de pedidos online com personalização meio a meio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
